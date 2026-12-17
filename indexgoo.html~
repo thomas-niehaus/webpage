@@ -1,0 +1,158 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><!--
+Design by TEMPLATED
+http://templated.co
+Released for free under the Creative Commons Attribution License
+Name : Old Stairwell
+Description: A two-column, fixed-width design with dark color scheme.
+Version : 1.0
+Released : 20130313
+--><title>Main page</title>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+  <meta content="" name="keywords" />
+  <meta content="" name="description" />
+  <link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700" />
+  <link media="all" type="text/css" rel="stylesheet" href="default.css" /><!--[if IE 6]>
+<link href="default_ie6.css" rel="stylesheet" type="text/css" />
+<![endif]--></head><body>
+
+<!--The wrapper holds the full page-->
+<div id="wrapper">
+<!--The header-->
+<div id="header">
+<div id="logo">
+<h1><a xmlns="http://www.w3.org/1999/xhtml" href="index.html">Thomas
+A. Niehaus</a><a xmlns="http://www.w3.org/1999/xhtml" href="index.html"><br />
+</a></h1>
+<p>Professor of Physics<br />
+</p>
+</div>
+<div id="menu">
+<ul>
+  <li><a title="" accesskey="1" href="subpages/research.html">Research</a></li>
+  <li><a title="" accesskey="2" href="subpages/people.html">About
+us<br />
+    </a></li>
+  <li><a title="" accesskey="3" href="subpages/publications.html">Publications<br />
+    </a></li>
+  <li><a title="" accesskey="5" href="mailto:thomas.niehaus%20%5Bat%5D%20univ-lyon1.fr">Contact
+Us</a></li>
+</ul>
+</div>
+</div>
+<!--End of the header-->
+
+
+<div id="page">
+<!--Grey part left-->
+<div id="content">
+<h2>Welcome!</h2>
+<img style="width: 750px; height: 250px;" alt="" src="images/spectrum_w750.png" /><br />
+<br />
+<p>We work at the theoretical level
+on the problem of light-matter
+interaction in nano structures. Besides method development on the
+dynamics of correlated many-electron systems, also the application to
+technologically relevant systems is a focal point. Examples are
+dye-sensitized solar cells, semiconductor quantum dots as flurescence
+markers in biology as well as photo-active amorphous materials that are
+used in the coating of rewritable CDs and DVDs. To this end computer
+simulations are performed which help in the understanding and
+prediction of light-induced processes at the atomic scale.</p>
+<p>At the <a href="http://ilm.univ-lyon1.fr/">Institut Lumière Matière</a> we are member of the groups <a href="http://ilm.univ-lyon1.fr/index.php?option=com_content&amp;view=article&amp;id=60&amp;catid=29"><span style="font-style: italic;">Modélisation de la Matière Condensée et
+des Interfaces</span></a> and <span style="font-style: italic;"><a href="http://ilm.univ-lyon1.fr/index.php?option=com_content&amp;view=article&amp;id=432&amp;catid=19">(nano)Matériaux
+pour l'Energie</a>. </span>&nbsp;&nbsp;&nbsp;&nbsp; <br />
+</p>
+<p><a class="button-style" href="subpages/research.html">Read
+More</a></p>
+</div>
+<!--End of Grey part left-->
+
+<!--Sidebar -->
+<div id="sidebar">
+<div id="tbox1">
+<h2>News<br />
+</h2>
+<ul class="style2">
+  <li class="first">
+    <ul class="style2">
+      <li class="first">
+        <h3>March 14<sup>th</sup> 2016</h3>
+        <p>Seung Mi Lee from the <a href="http://nano.kriss.re.kr/">Materials Genome Center</a> in Korea visits the iLM. She will give a talk on Thursday, March 24 in the MMCI group.&nbsp;</p>
+      </li>
+    </ul>
+    <ul class="style2">
+      <li class="first">
+        <h3>December 10<sup>th</sup> 2015</h3>
+        <p>Talk at the MMCI group meeting.&nbsp;</p>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <ul class="style2">
+      <li>
+        <h3>December 1<sup>st</sup> 2015</h3>
+Official start at the University Lyon.<br />
+      </li>
+      <li><br />
+      </li>
+    </ul>
+  </li>
+</ul>
+</div>
+</div>
+<!--End of Sidebar -->
+</div>
+<!--End of grey part -->
+
+<!--White part -->
+<div id="three-column">
+
+<!--Tbox1 -->
+<div id="tbox1">
+<h2>Most recent publication</h2>
+</p>
+<p>
+<img style="width: 200px; height: 100px;" alt="" src="images/pub83_opt.png" hspace="50" />
+<p><a href="http://pubs.acs.org/doi/abs/10.1021/acs.jpcc.5b12355"></p>
+<p>Light Absorption of Contacted Molecules: Insights and Impediments from Atomistic Simulations</a> - Niehaus, T.A., Frauenheim, T. and Korff, B. - J. Phys. Chem. C &nbsp;<span style="font-weight: bold;">120</span> 3699 (2016)</p>
+</div>
+<!--End of Tbox1 -->
+
+<!--Tbox2 -->
+<div id="tbox2">
+<h2>Fragmenting footballs</h2>
+
+<iframe src="https://www.youtube.com/embed/-daZqi0aq0Y" allowfullscreen="" frameborder="0" height="170" width="280"> </iframe>
+
+<p>Excited state molecular dynamics
+simulation of a fullerene subjected to a 100 fs laser pulse with 1.55
+eV carrier frequency and fluence of 1.3 J/cm<sup>2</sup>.</p>
+</div>
+<!--End of Tbox2 -->
+
+<!--Tbox3 -->
+<div id="tbox3">
+<h2>Institut Lumière Matière<br />
+</h2>
+<img style="width: 170px; height: 80px;" alt="iLM" src="images/logo_ILM.png" hspace="50" /><br />
+<img style="width: 300px; height: 79px;" alt="UCBL" src="images/logo-lyon1.png" vspace="40" /><br />
+<br />
+</div>
+<!--End of Tbox3 -->
+
+</div>
+<!--End of White part -->
+
+<!--Footer -->
+<div id="footer">
+<p>Template by <a href="http://templated.co" rel="nofollow">TEMPLATED</a>.&nbsp;
+Spectrum by russianspectre.<br />
+</p>
+</div>
+<!--End of footer -->
+
+</div>
+<!--End of The wrapper-->
+
+</body></html>

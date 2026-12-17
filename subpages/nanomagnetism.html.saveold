@@ -1,0 +1,160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><!--
+Design by TEMPLATED
+http://templated.co
+Released for free under the Creative Commons Attribution License
+Name : Old Stairwell
+Description: A two-column, fixed-width design with dark color scheme.
+Version : 1.0
+Released : 20130313
+--><title>Research</title>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+  <meta content="" name="keywords" />
+  <meta content="" name="description" />
+  <link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700" />
+  <link media="all" type="text/css" rel="stylesheet" href="../default.css" /><!--[if IE 6]>
+<link href="default_ie6.css" rel="stylesheet" type="text/css" />
+<![endif]--></head><body>
+
+<!--The wrapper holds the full page-->
+<div id="wrapper">
+<!--The header-->
+<div id="header">
+<div id="logo">
+<h1><a xmlns="http://www.w3.org/1999/xhtml" href="../index.html">Thomas
+A. Niehaus</a><a xmlns="http://www.w3.org/1999/xhtml" href="../index.html"><br />
+</a></h1>
+<p>Professor of Physics<br />
+</p>
+</div>
+<div id="menu">
+<ul>
+  <li><a title="" accesskey="1" href="research.html">Research</a></li>
+  <li><a title="" accesskey="2" href="people.html">About
+us<br />
+    </a></li>
+  <li><a title="" accesskey="3" href="publications.html">Publications<br />
+    </a></li>
+  <li><a title="" accesskey="5" href="mailto:thomas.niehaus%20%5Bat%5D%20univ-lyon1.fr">Contact
+Us</a></li>
+</ul>
+</div>
+</div>
+<!--End of the header-->
+
+
+<div id="page">
+<!--Grey part left-->
+<div id="content">
+
+<big><big><big><span style="font-weight: bold;">Master NSE Nanomagnetism and Spintronics</span></big></big></big><br />
+
+<br />
+
+<h2>News</h2>
+Next lecture on Sep 22th 14:00 in building Quai 43 room 111 at UCBL
+<!-- <h2>Online survey</h2> -->
+<!-- Please participate in an online survey that will be used to improve this course in the future. The poll will roughly take 15 min of your time and is completely anonymous. The questions can be found <a href="https://fr.surveymonkey.com/r/MBXTPY3">here</a>. Thanks a lot! -->
+<!-- <ul> </ul> -->
+
+<!-- <h2>Exam</h2> -->
+<!-- The exam will take place 18/01/2017 from 14:00 to 16:00 in the room Lippmann 207 at UCBL. Allowed material is a single, hand-written, double-sided A4 sheet of paper, that may contain any material you deem useful. A pocket calculator is also allowed. All other electronic equipment (e.g., laptop, smartphone, tablet) must be strictly turned off. Please, bring your student ID/ID/passport to identify yourself.    -->
+<!-- <ul> </ul> -->
+<h2>Planning</h2>
+<a href="../data/nanomag/ZeitlicherAufbau.pdf">Timetable</a>
+<h2>Additional reading</h2>
+<ul>
+ <li> If this is your first contact with the Maxwell equations, div, grad and curl you can read either <a href="../data/nanomag/10-MaxwellAndStokes-22C-W15-1.pdf">[link]</a> (short writeup) or <a href="../data/nanomag/A-students-guide-to-maxwells-equations-D.-FleischLEISC.pdf">[link]</a> (longer writeup)</li>
+<li>Very good textbook: "Mathematical Methods in the Physical Sciences" by Mary L. Boas, Chapter 6.</li>
+ <li> Online textbook on Quantum Mechanics, that explains the important concepts without unnecessary math. Chapters 2-4 cover nearly everything that is needed in this course. This includes the coupling of angular momenta.  <a href="https://web1.eng.famu.fsu.edu/~dommelen/quantum/">[link]</a> </li>
+<li>This <a href="https://www.youtube.com/watch?v=lMFgfqRZYoc">video</a> is highly recommended for students who are not comfortable with the concept of operators in quantum mechanics. </li>
+<li>Another video provides some background on the addition of angular momenta in quantum mechanics. <a href="https://www.youtube.com/watch?v=rVdumZRqDs8">[here]</a> </li>
+</ul>
+<h2>Course material</h2>
+
+<ul>
+  <li><a href="../data/nanomag/LectureNotes-CM-NSE-Nanomagnetism.pdf">Lecture notes (first block of lectures)</a></li>
+<li><a href="../data/nanomag/Cours-Dahlem-masterNSE_2016.pdf">Lecture notes by Franck Dahlem on experimental methods</a></li>
+ <li><a href="../data/nanomag/Lecture-6-Micromagnetism.pdf">Lecture 6: Micromagnetism</a></li>
+<li><a href="../data/nanomag/Lecture-7-Nanomagnetism.pdf">Lecture 7: Nanomagnetism</a></li>
+ <li><a href="../data/nanomag/Lecture-8-Nanoparticles+Spintronics.pdf">Lecture 8: Nanoparticles and Spintronics</a></li>
+
+  <li>Resources explaining the nabla operator, curl, div, grad, the relation of Maxwells equations in integral and differential form
+  <ul>
+    <li>Short write-up:  Google "Maxwell’s Equations Stokes Theorem and the Speed of Light" and open the first hit.</li>
+    <li>Long write-up: Google "A student guide to maxwell's equation"</li>
+    <li>Very good textbook: "Mathematical Methods in the Physical Sciences" by Mary L. Boas, Chapter 6.</li>
+  </ul>
+  <li>This <a href="https://www.youtube.com/watch?v=lMFgfqRZYoc">video</a> is highly recommended for students who are not comfortable with the concept of operators in quantum mechanics. </li>
+  <li>Another video provides some background on the addition of angular momenta in quantum mechanics. <a href="https://www.youtube.com/watch?v=rVdumZRqDs8">[here]</a> </li>
+  <li>The lecture given by Olivier Fruchart (SPINTEC) can be found <a href="../data/nanomag/3d-fruchart-towards-3d-2016.pdf">[here]</a> </li>
+  </li>
+</ul>
+
+<h2>Problem sheets for the TD</h2>
+
+<ul>
+  <li><a href="../data/nanomag/TD1_Problems.pdf">TD 1</a></li>
+  <li><a href="../data/nanomag/TD2_Problems.pdf">TD 2</a></li>
+  <li><a href="../data/nanomag/TD3_Problems.pdf">TD 3 </a>(new, will be discussed this Wednesday) </li>
+</ul>
+
+<!-- <h2>Topics for seminar presentations</h2> -->
+
+<!-- The presentations should be 15 min (not more, please stay on time) and given by a single student. Topics already taken are marked in parentheses. Note that the final marks will be provided based on the exam only. Notwithstanding, the presentation is required to obtain the credit points. -->
+<!-- <p>Please send your talk to me at least 24 h before your talk is scheduled. Talks arriving later (or not at all) can not be considered. If the file is large (> 2MB) please use services like Dropbox etc. You can prepare your talk using PowerPoint (installed is PP 2013), Libreoffice (installed version 15) or as PDF (recommended, Adobe Reader XI) .</p> -->
+<!-- <ul> -->
+<!--   <li>One of the 23 milestones of spintronics research mentioned in this <a href="http://www.nature.com/milestones/milespin/timeline.html">article</a>.</li> -->
+<!--   <li>Milestone 1 - "Zeeman effect" [Zirane, 07/12/16]</li> -->
+<!--   <li>Milestone 15 - "MRI" [Brotman, 07/12/16]</li> -->
+<!--   <li>Milestone 17 - "Dilute Magnetic Semiconductors" [Cavalcante, 11/01/17]</li> -->
+<!--   <li>Milestone 18 - "Giant magnetoresistance" [Della Torre, 14/12/16]</li> -->
+<!--   <li>Milestone 23 - "Semiconductor spintronics" [Le Maoult, 11/01/17]</li> -->
+<!--   <li>Nano-bio-magnetism [Yun, 07/12/16]</li> -->
+<!--   <li>Magnetic nanoparticles as contrast agents in Nuclear Magnetic Resonance [Rodríguez Ramírez, 14/12/16]</li> -->
+<!--   <li>Magnetic nanoparticles in thermal cancer treatment [Cibaka Ndaya, 11/01/17]</li> -->
+  
+<!--   <li>Femtosecond magnetization dynamics [Mohammmadi, 14/12/16]</li> -->
+<!--   <li> Magnetic resonance force microscopy [Liu, 07/12/16]</li> -->
+  
+<!--   <li>Spin caloritronics [Jebali, 11/01/17]</li> -->
+  
+<!--   <li>Spin waves [Shen, 07/12/16]</li> -->
+  
+<!--   <li>The Datta-Das transistor [Santos Neto, 11/01/17]</li> -->
+
+<!--   <li>The various forms of the Hall effect: Integer Quantum Hall effect, Fractional Quantum Hall effect, Spin Hall effect,  Quantum Spin Hall effect. Presentations can be on any subset of these effects. [Cao, 14/12/16]</li> -->
+  
+<!--   <li>Methods: spin polarized Scanning Tunneling Microscopy [Aloui, 11/01/17]</li> -->
+  
+<!--   <li>Methods: magneto-optics [Cathagne, 07/12/16]</li> -->
+  
+<!--   <li>Methods: experiments with synchrotron radiation: X-ray Magnetic Circular Dichroism and others [Sarelli, 14/12/16]</li> -->
+  
+<!--   <li>Technology: magnetic hard disc read heads [Dagher, 14/12/16]</li> -->
+
+  
+<!--   <li>Technology: magnetic RAM [Suh, 14/12/16]</li> -->
+<!-- </ul> -->
+
+</div>
+<!--End of Grey part left-->
+
+
+
+</div>
+<!--End of grey part -->
+
+
+<!--Footer -->
+<div id="footer">
+<p>Template by <a href="http://templated.co" rel="nofollow">TEMPLATED</a>.&nbsp;
+Spectrum by russianspectre.<br />
+</p>
+</div>
+<!--End of footer -->
+
+</div>
+<!--End of The wrapper-->
+
+</body></html>

@@ -1,0 +1,10 @@
+2016-07-15 19:54:13: -- Analysis Started by User
+2016-07-15 19:54:13: Changes: 2, Conflicts: 0, CopyTime: 0, CopyState: 0/0, Errors: 0, All: 105
+2016-07-15 19:54:13: Right to Left: Copy File: 2 
+2016-07-15 19:54:13: -- Analysis Complete. Time 00:00:02, Speed: 52 files/s
+2016-07-15 19:54:13: 
+2016-07-15 19:54:17: == Sync Started by User
+2016-07-15 19:54:17: Copy New 'sftp://ilmfixe493/data/niehaus/web/images/MEZIANEMehdi.JPG' -> 'C:/Users/thomas.niehaus/Work/web/images/MEZIANEMehdi.JPG'
+2016-07-15 19:54:17: Copy New 'sftp://ilmfixe493/data/niehaus/web/images/NessimJebali.jpg' -> 'C:/Users/thomas.niehaus/Work/web/images/NessimJebali.jpg'
+2016-07-15 19:54:17: == Sync Complete. Time: 00:00:02, Speed: 1,62 MB/s, OK: 2, Errors: 0
+2016-07-15 19:54:17: 

@@ -1,0 +1,348 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html  xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta  http-equiv="content-type"  content="application/xhtml+xml; charset=utf-8" />
+    <!--
+Design by TEMPLATEDhttp://templated.co
+Released for free under the Creative Commons Attribution LicenseName : Old Stairwell
+Description: A two-column, fixed-width design with dark color scheme.Version : 1.0
+Released : 20130313-->
+    <title>About us</title>
+    <meta  name="keywords"  content="" />
+    <meta  name="description"  content="" />
+    <link  href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700"
+       rel="stylesheet"  type="text/css" />
+    <link  href="../default.css"  rel="stylesheet"  type="text/css"  media="all" />
+    <!--[if IE 6]>
+<link href="default_ie6.css" rel="stylesheet" type="text/css" /><![endif]-->
+  </head>
+  <body>
+    <!--The wrapper holds the full page-->
+    <div  id="wrapper">
+      <!--The header-->
+      <div  id="header">
+        <div  id="logo">
+          <h1><a  href="../index.html"  xmlns="http://www.w3.org/1999/xhtml">Thomas
+A.
+              Niehaus</a><a  href="../index.html"  xmlns="http://www.w3.org/1999/xhtml"><br />
+            </a></h1>
+          <p>Professor of Physics<br />
+          </p>
+        </div>
+        <div  id="menu">
+          <ul>
+            <li><a  href="research.html"  accesskey="1"  title="">Research</a></li>
+            <li><a  href="people.html"  accesskey="2"  title="">About
+                us<br />
+              </a></li>
+            <li><a  href="publications.html"  accesskey="3"  title="">Publications<br />
+              </a></li>
+            <li><a  href="mailto:thomas.niehaus%20%5Bat%5D%20univ-lyon1.fr"  accesskey="5"
+                 title="">Contact
+                Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <!--End of the header-->
+      <div  id="page">
+        <!--Grey part left-->
+        <div  id="content">
+          <h2>About us<br />
+          </h2>
+          <img  src="../images/spectrum_w750.png"  alt=""  style="width: 750px; height: 100px;" /><br />
+          <p><span  style="text-decoration: underline;"></span></p>
+          <p>At the <a  href="http://ilm.univ-lyon1.fr/">Institut Lumière
+              Matière</a> we are member of the group <a  href="http://ilm.univ-lyon1.fr/index.php?option=com_content&amp;view=article&amp;id=60&amp;catid=29"><span
+                 style="font-style: italic;">Modélisation de la Matière
+                Condensée et
+                des Interfaces.</span></a> </span>     <br />
+          </p>
+        </div>
+        <!--End of Grey part left-->
+      </div>
+      <!--End of grey part -->
+      <!--White part -->
+      <div  id="two-column">
+        <h3><big><big> Prof. Dr. Thomas NIEHAUS</big></big></h3>
+        <table  cellspacing="2"  cellpadding="2"  border="0"  style="text-align: left; width: 100%;">
+          <tbody>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/IMG_0666.JPG"
+                   alt="Me"  style="width: 320px; height: 240px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <table  cellspacing="2"  cellpadding="2"  border="2"  style="text-align: left; width: 451px; height: 244px;">
+                  <tbody>
+                    <tr>
+                      <td  style="vertical-align: top; background-color: rgb(0, 0, 102);"><span
+                           style="font-weight: bold; color: white;">Address</span><br />
+                      </td>
+                      <td  style="vertical-align: top; width: 60%;">Institut
+                        Lumière Matière<br />
+                        UMR5306 CNRS<br />
+                        Université Claude Bernard Lyon 1<br />
+                        Campus LyonTech - La Doua<br />
+                        10 rue Ada Byron<br />
+                        69622 Villeurbanne CEDEX, France<br />
+                        <br />
+                      </td>
+                    </tr>
+                    <tr>
+                      <td  style="vertical-align: top; background-color: rgb(0, 0, 102);"><span
+                           style="font-weight: bold; color: white;">Phone</span><br />
+                      </td>
+                      <td  style="vertical-align: top;">+33 (0) 4 72 43 15 71<br />
+                      </td>
+                    </tr>
+                    <tr>
+                      <td  style="vertical-align: top; background-color: rgb(0, 0, 102);"><span
+                           style="font-weight: bold; color: white;">eMail</span><br />
+                      </td>
+                      <td  style="vertical-align: top;">thomas.niehaus (at)
+                        univ-lyon1.fr<br />
+                      </td>
+                    </tr>
+                    <tr>
+                      <td  style="vertical-align: top; background-color: rgb(0, 0, 102);"><span
+                           style="font-weight: bold; color: white;">Room</span><br />
+                      </td>
+                      <td  style="vertical-align: top;">Brillouin building, 4th
+                        floor, room 14-006<br />
+                      </td>
+                    </tr>
+                    <tr>
+                      <td  style="vertical-align: top; background-color: rgb(0, 0, 102);"><span
+                           style="font-weight: bold; color: white;">CV</span><br />
+                      </td>
+                      <td  style="vertical-align: top;"> <a  href="../data/CV_Niehaus.pdf">[pdf]</a>
+                        <br />
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <br />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <br />
+        <h2>Co-workers</h2>
+        <br />
+        <!-- <table  cellspacing="2"  cellpadding="2"  border="1"  style="text-align: left; width: 408px; height: 490px;"> -->
+	<table  cellspacing="2"  cellpadding="2"  border="1"  style="text-align: left; width: 408px; height: 290px;">  
+          <tbody>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/rsz_chloe.jpg"
+                   alt="Tabatabaei"  style="width: 120px; height: 120px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Chloé Andrade</h5>
+                PhD student<br />
+                Institut Lumière Matière <br />
+                chloe.andrade (at) univ-lyon1.fr <br />
+              </td>
+            </tr>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/yasser.png"
+                   alt="Sigi"  style="width: 120px; height: 168px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Yasser Khachai (M2)</h5>
+                Master student<br />
+                Institut Lumière Matière <br />
+                 yasser.khachai (at) univ-lyon1.fr<br />
+                <br />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <br />
+        <hr  style="width: 100%; height: 2px;" /><br />
+        <h2>Former students and PostDocs<br />
+        </h2>
+        <br />
+        <table  cellspacing="2"  cellpadding="2"  border="1"  style="text-align: left; width: 822px; height: 688px;">
+          <tbody>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/Manohar_opt.jpg"
+                   alt="Manohar"  style="width: 135px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Manohar Awasthi</h5>
+                PostDoc<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/Vitalij_opt.jpg"
+                   alt="Vitalij"  style="width: 119px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Vitalij Lutsker</h5>
+                PhD student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/Korbinian_Groh_opt.jpg"
+                   alt="Korbinian"  style="width: 113px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Korbinian Groh</h5>
+                Master student<br />
+                <br />
+              </td>
+            </tr>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/Bernhard_opt.jpg"
+                   alt="Bernhard"  style="width: 131px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Bernhard Grundkötter</h5>
+                PhD student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/Foto-Florian_Pickl_opt.jpg"
+                   alt="Florian"  style="width: 123px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Florian Pickl</h5>
+                Bachelor student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5><img  src="../images/adriel_opt.jpg"  alt="Adriel"  style="width: 109px; height: 150px;" /><br />
+                </h5>
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Adriel Dominguez</h5>
+                PhD student<br />
+                <br />
+              </td>
+            </tr>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/Birgit_Kociper_opt.jpg"
+                   alt="Birgit"  style="width: 124px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Birgit Kociper</h5>
+                Master student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/yong_opt.jpg"
+                   alt="Yong"  style="width: 112px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Yong Wang</h5>
+                PhD student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/Heringer_David_opt.jpg"
+                   alt="David"  style="width: 135px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>David Heringer</h5>
+                PhD student<br />
+                <br />
+              </td>
+            </tr>
+            <tr>
+              <td  style="vertical-align: top;"><img  src="../images/My_Psi_opt.png"
+                   alt="psi"  style="width: 150px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Moritz Frankerl</h5>
+                Bachelor student<br />
+                <br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/My_Psi_opt.png"
+                   alt="psi"  style="width: 150px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Alexander Hupfer</h5>
+                <br />
+                Master student<br />
+              </td>
+              <td  style="vertical-align: top;"><img  src="../images/Richard_Gottschalk_opt.jpg"
+                   alt=""  style="width: 128px; height: 150px;" /><br />
+              </td>
+              <td  style="vertical-align: top;">
+                <h5>Richard Gottschalk</h5>
+                PhD student </td>
+            </tr>
+            <tr>
+              <td><img  src="../images/NessimJebali_opt.jpg"  alt=""  style="width: 99px; height: 150px;" /></td>
+              <td>
+                <h5>Nessim Jebali</h5>
+                <br />
+                Master student (M1)</td>
+              <td><img  src="../images/eichenseher.jpg"  alt="Eichenseher"
+                   style="width: 120px; height: 150px;" /></td>
+              <td>
+                <h5>Petra Eichenseher</h5>
+                <br />
+                Master student </td>
+              <td><img  src="../images/Sragen_Indonesia_opt.jpg"
+                   alt="Setianto"  style="width: 112px; height: 150px;" /></td>
+              <td>
+                <h5>Setianto</h5>
+                <br />
+                PhD student </td>
+            </tr>
+            <tr>
+              <td><img  src="../images/GabrielaHerrero.jpg"  alt="Gabriela"  style="width: 120px; height: 150px;" /></td>
+              <td>
+                <h5>Gabriela Herrero</h5>
+                <br />
+                Master student (M2)</td>
+              <td><img  src="../images/melissen.png"  alt="Sigismund" style="width: 120px; height: 150px;" /></td>
+              <td>
+                <h5>Sigismund Melissen</h5>
+                <br />PostDoc
+                 </td>
+              <td><img  src="../images/MEZIANEMehdi_opt.jpg"  alt="Mehdi" style="width: 123px; height: 150px;" /></td>
+              <td>
+                <h5>Mehdi Meziane</h5>
+                <br />PhD student
+              </td>
+            </tr>
+	    <tr>
+              <td><img  src="../images/Fatemeh.jpg"  alt="Fatemeh" style="width: 120px; height: 150px;" /></td>
+              <td>
+                <h5>Fatemeh Tabatabaei</h5>
+                <br />PhD student
+              </td>
+	      <td><img  src="../images/rsz_dylan_for_thomas.jpg"  alt="Dylan" style="width: 120px; height: 173px;" /></td>
+              <td>
+                <h5>Dylan Bissuel</h5>
+                <br />PhD student
+              </td>
+	      
+              <td><img  src="../images/rsz_tammo.jpg"  alt="Tammo" style="width: 120px; height: 120px;" /></td>
+              <td>
+                <h5>Tammo van der Heide</h5>
+                <br />PhD student
+              </td>	      
+	    </tr>
+	    <tr>
+	      <td  style="vertical-align: top;"><img  src="../images/My_Psi_opt.png"
+                   alt="psi"  style="width: 150px; height: 150px;" /><br />
+              </td>
+              <td>
+                <h5>Gabriel Henrique Batista</h5>
+                <br /> Guest student (Brasil) 
+              </td>
+	    </tr>  
+          </tbody>
+        </table>
+        <br />
+      </div>
+      <!--End of White part -->
+      <!--Footer -->
+      <div  id="footer">
+        <p>Template by <a  rel="nofollow"  href="http://templated.co">TEMPLATED</a>. 
+Spectrum
+          by russianspectre.<br />
+        </p>
+      </div>
+      <!--End of footer -->
+    </div>
+    <!--End of The wrapper-->
+  </body>
+</html>
